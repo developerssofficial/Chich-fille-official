@@ -1,0 +1,12 @@
+{
+  "name": "CFA Digital Concept",
+  "description": "A high-conversion, production-ready digital experience for Chick-fil-A, featuring mobile ordering, rewards integration, and premium brand storytelling.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "Mobile Ordering",
+    "Rewards Program",
+    "Location Finder"
+  ]
+}
